@@ -1,0 +1,1 @@
+The goal was to build a cheap DIY autonomous hoover that could clean at room size, using mostly parts I had laying around.
